@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "This is a live Course",
   "scripts": {
-    "start": "parcel Coding/index.html",
-    "build": "parcel build Coding/index.html",
+    "start": "node init && parcel Coding/index.html",
+    "build": "node init && parcel build Coding/index.html",
     "test": "jest"
   },
   "repository": {
